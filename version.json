@@ -4,6 +4,6 @@
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
   "update_message": "\n\nYang baru:\n- perubahan ikon",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/v1.5/app-release.apk",
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/1.5/app-release.apk.apk",
   "changelog": "bug fix"
 }
