@@ -1,9 +1,9 @@
 {
-  "latest_version": "1.5",
-  "latest_version_code": 6,
+  "latest_version": "1.6",
+  "latest_version_code": 7,
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
-  "update_message": "\n\nYang baru:\n- perubahan ikon",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/1.5/app-release.apk",
+  "update_message": "\n\nYang baru:\n- Patch pilihan durasi Lifetime untuk paket PRO dan BISNIS telah diterapkan.",
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/1.6/app-release.apk",
   "changelog": "bug fix"
 }
