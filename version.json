@@ -4,6 +4,6 @@
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
   "update_message": "\n\nYang baru:\n- Masalah izin ditolak, saat Cadangkan ke Cloud sudah diperbaiki.",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/1.6/app-release.apk",
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/1.7/app-release.apk",
   "changelog": "bug fix"
 }
