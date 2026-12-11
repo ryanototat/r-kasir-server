@@ -1,9 +1,9 @@
 {
-  "latest_version": "1.9",
-  "latest_version_code": 10,
+  "latest_version": "2.0",
+  "latest_version_code": 11,
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
-  "update_message": "\n\nYang baru:\n- tambahkan fitur created label produk & fix .",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/1.9/app-release.apk",
+  "update_message": "\n\nYang baru:\n- Fitur Edit dan Hapus transaksi kini sudah tersedia di tab Laporan → Riwayat .",
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.0/app-release.apk",
   "changelog": "bug fix"
 }
