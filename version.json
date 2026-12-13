@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.0",
-  "latest_version_code": 11,
+  "latest_version": "2.1",
+  "latest_version_code": 12,
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
-  "update_message": "\n\nYang baru:\n- Fitur Edit dan Hapus transaksi kini sudah tersedia di tab Laporan → Riwayat .",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.0/app-release.apk",
+  "update_message": "\n\nYang baru:\n- Kasir kini disederhanakan menjadi satu tombol Bayar >>> setelah kasir memilih produk, tanpa tombol Keranjang terpisah. .",
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.1/app-release.apk",
   "changelog": "bug fix"
 }
