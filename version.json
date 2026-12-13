@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.1",
-  "latest_version_code": 12,
+  "latest_version": "2.2",
+  "latest_version_code": 13,
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
-  "update_message": "\n\nYang baru:\n- Kasir kini disederhanakan menjadi satu tombol Bayar >>> setelah kasir memilih produk, tanpa tombol Keranjang terpisah. .",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.1/app-release.apk",
+  "update_message": "\n\nYang baru:\n- Fitur Stok Menipis dan Daftar Belanja sudah selesai dibuat.",
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.2/app-release.apk",
   "changelog": "bug fix"
 }
