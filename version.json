@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.3",
-  "latest_version_code": 14,
+  "latest_version": "2.4",
+  "latest_version_code": 15,
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
-  "update_message": "migrasi.",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.3/app-release.apk",
+  "update_message": "Fix Bug.",
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.4/app-release.apk",
   "changelog": "QRIS asli, stok menipis, tanda tangan aplikasi baru"
 }
