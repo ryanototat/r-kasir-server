@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.5",
-  "latest_version_code": 16,
+  "latest_version": "2.6",
+  "latest_version_code": 17,
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
   "update_message": "Fix Bug.",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.5/app-release.apk",
-  "changelog": "fitur dalate akun / hapus akun sudah tersedia"
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.6/app-release.apk",
+  "changelog": "fitur list grip view sudah release."
 }
