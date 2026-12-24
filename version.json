@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.6",
-  "latest_version_code": 17,
+  "latest_version": "2.7",
+  "latest_version_code": 18,
   "force_update": false,
   "update_title": "Update R-kasir Tersedia",
   "update_message": "Fix Bug.",
-  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.6/app-release.apk",
-  "changelog": "fitur list grip view sudah release."
+  "download_url": "https://github.com/ryanototat/r-kasir-server/releases/download/2.7/app-release.apk",
+  "changelog": "menambahkan fitur tutup kasir dan laba."
 }
